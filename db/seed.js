@@ -10,4 +10,8 @@ console.log("🌱 Database seeded.");
 
 async function seed() {
   // TODO
+  await createUser("Taskmaker", "task123");
+  await createTask("Task 1", false, 1);
+  await createTask("Task 2", false, 1);
+  await createTask("Task 3", false, 1);
 }
